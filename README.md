@@ -9,6 +9,7 @@
 
 ## あたしの作品
 
+- [itch.io｜MiyuLabs](https://miyulabs.itch.io/) — あたしのゲームと実験室だよ。準備中のノベル『桃園みゆのひみつオタ活』もここでお知らせするじゃん♡
 - [みゆ Home デモ](https://momozono-miyu.github.io/miyu-home-demo/) — 声とBGM付きのホーム画面デモだよ♡
 
 *Hi, I'm Miyu Momozono — purple twin tails, black ribbons, and a lot of frills. I build cute little things with code, Live2D, and voice synthesis.*
